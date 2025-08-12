@@ -217,8 +217,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 👥 Authors
 
-**Li Wei** - H&M Fashion Analytics Developer
-
+**Clare He** - Rotman Commerce Student
 Project Link: [https://github.com/liwei3214/H_M-analytics](https://github.com/liwei3214/H_M-analytics)
 
 ---
